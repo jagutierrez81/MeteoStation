@@ -21,6 +21,18 @@
         <p class="intro-note">Condiciones actuales y evolución horaria de tus lugares.</p>
       </section>
 
+      <section class="panel ventusky-panel" aria-labelledby="map-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">MAPA INTERACTIVO</p><h2 id="map-title">Mapa meteorológico · zona seleccionada</h2></div>
+          <span class="source-tag">VENTUSKY</span>
+        </div>
+        <p id="map-description">Explora viento, temperatura, precipitación y evolución temporal. Vista inicial centrada en Torrelodones.</p>
+        <div class="ventusky-frame">
+          <iframe id="ventusky-map" title="Mapa meteorológico interactivo de Ventusky" src="https://embed.ventusky.com/?p=40.5667%3B-3.9167%3B9&amp;l=wind" width="100%" height="520" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <div class="map-footer"><span>Mapa proporcionado por Ventusky · los datos pueden diferir de Open-Meteo.</span><a id="ventusky-open" href="https://www.ventusky.com/?p=40.5667;-3.9167;9&amp;l=wind" target="_blank" rel="noopener">Abrir esta zona en Ventusky ↗</a></div>
+      </section>
+
       <nav id="location-tabs" class="location-tabs" aria-label="Localidades"></nav>
 
       <section id="weather-panel" class="weather-panel" aria-live="polite">
@@ -37,11 +49,11 @@
 
         <article class="panel mountain-panel">
           <div class="section-heading"><div><p class="eyebrow">EN DIRECTO</p><h2>Webcams</h2></div><span class="source-tag">MONTAÑA</span></div>
-          <p>Acceso rápido a cámaras de las zonas de interés. La disponibilidad de imagen integrada depende de cada operador.</p>
+          <p>Cámaras agrupadas por localidad. Se abren en la web del operador; algunas imágenes pueden actualizarse periódicamente y no ser vídeo continuo.</p>
           <div id="webcam-links" class="webcam-links"></div>
         </article>
       </section>
-      <footer><span>MeteoStation · MVP 0.1</span><span>Datos meteorológicos: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
+      <footer><span>MeteoStation · MVP 0.4.2</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
     </main>
   </div>
   <script src="assets/app.js"></script>
