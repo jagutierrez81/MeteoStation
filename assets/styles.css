@@ -81,3 +81,27 @@ footer a { color:#b4cde5; text-decoration:none; }
   .current-temp { font-size:46px; }
   .place-name { font-size:18px; }
 }
+/* MeteoStation 0.2: previsión de nieve y webcams agrupadas */
+.snow-forecast { margin-top: 20px; }
+.snow-days { display:flex; gap:9px; overflow-x:auto; padding:2px 0 9px; -webkit-overflow-scrolling:touch; }
+.snow-day { flex:0 0 116px; text-align:center; padding:12px 9px; border:1px solid rgba(255,255,255,.10); border-radius:13px; background:rgba(7,22,39,.25); }
+.snow-date { color:#b9cadd; font-size:11px; }
+.snow-icon { font-size:21px; margin:8px 0 4px; }
+.snow-amount { font-size:21px; font-weight:700; color:#e7f4ff; }
+.snow-amount small { font-size:10px; font-weight:400; color:#b9cadd; }
+.snow-chance,.snow-range { margin-top:6px; color:#b9cadd; font-size:10px; }
+.snow-disclaimer { margin:10px 0 0; color:#aebfd0; font-size:10px; line-height:1.5; }
+.webcam-links { display:block; }
+.webcam-group { padding:10px 0; border-top:1px solid rgba(255,255,255,.10); }
+.webcam-group:first-child { border-top:0; padding-top:0; }
+.webcam-group strong { display:block; margin-bottom:8px; color:#f0f5fa; font-size:12px; }
+.webcam-group a { margin:0 6px 6px 0; }
+.webcam-note { display:block; margin:0 0 8px; color:#aebfd0; font-size:11px; line-height:1.45; }
+
+/* MeteoStation 0.3: mapa Ventusky integrado en portada */
+.ventusky-panel { margin: 0 0 16px; padding: 21px; }
+.ventusky-frame { width: 100%; height: 520px; overflow: hidden; border-radius: 13px; background: rgba(5,16,29,.45); border: 1px solid rgba(255,255,255,.12); }
+.ventusky-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.map-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 11px; color: #aebfd0; font-size: 10px; line-height: 1.5; }
+.map-footer a { color: #b8d7f4; text-decoration: none; white-space: nowrap; }
+@media (max-width:700px) { .ventusky-panel { padding: 16px; } .ventusky-frame { height: 430px; } .map-footer { display: block; } .map-footer a { display: inline-block; margin-top: 7px; } }
