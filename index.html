@@ -40,7 +40,7 @@
         <div class="loading">Consultando datos meteorológicos…</div>
       </section>
 
-      <section class="panel meteoaran-panel" aria-labelledby="meteoaran-title">
+      <section id="meteoaran-panel" class="panel meteoaran-panel" aria-labelledby="meteoaran-title" style="display:none" aria-hidden="true">
         <div class="section-heading">
           <div><p class="eyebrow">PREVISIÓN EXTERNA · VAL D’ARAN</p><h2 id="meteoaran-title">MeteoAran</h2></div>
           <span class="source-tag">FUENTE ORIGINAL</span>
@@ -48,8 +48,8 @@
         <p class="meteoaran-intro">Consulta aquí los partes y previsiones publicados por MeteoAran. El contenido se muestra desde su propia web, sin copiar ni modificar sus datos.</p>
         <div class="meteoaran-frame">
           <iframe
+            id="meteoaran-frame"
             title="Previsión original publicada por MeteoAran"
-            src="https://meteoaran.com/es/forecast/archive"
             loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen>
@@ -75,9 +75,10 @@
           <div id="webcam-links" class="webcam-links"></div>
         </article>
       </section>
-      <footer><span>MeteoStation · MVP 0.4.3</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Previsión Aran: <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">MeteoAran</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
+      <footer><span>MeteoStation · MVP 0.4.4</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Previsión Aran: <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">MeteoAran</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
     </main>
   </div>
   <script src="assets/app.js"></script>
+  <script src="assets/meteoaran-toggle.js"></script>
 </body>
 </html>
