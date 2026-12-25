@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d49">
+  <meta name="description" content="MeteoStation: meteorología de montaña y localidades.">
+  <title>MeteoStation</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">◒</span><div><strong>MeteoStation</strong><small>METEOROLOGÍA · MONTAÑA</small></div></div>
+      <div class="top-meta"><span id="updated">Conectando…</span><button id="refresh" class="refresh" type="button" aria-label="Actualizar">↻</button></div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div><p class="eyebrow">RED DE OBSERVACIÓN</p><h1>El tiempo, <span>a tu manera.</span></h1></div>
+        <p class="intro-note">Condiciones actuales y evolución horaria de tus lugares.</p>
+      </section>
+
+      <nav id="location-tabs" class="location-tabs" aria-label="Localidades"></nav>
+
+      <section id="weather-panel" class="weather-panel" aria-live="polite">
+        <div class="loading">Consultando datos meteorológicos…</div>
+      </section>
+
+      <section class="lower-grid">
+        <article class="panel alerts-panel">
+          <div class="section-heading"><div><p class="eyebrow">SEGURIDAD</p><h2>Avisos oficiales</h2></div><span class="source-tag">AEMET</span></div>
+          <p>Consulta los avisos meteorológicos oficiales activos por zona. Los avisos se publican en formato CAP/RSS por AEMET.</p>
+          <div id="alert-links" class="alert-links"></div>
+          <a class="text-link" href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">Ver mapa nacional de avisos de AEMET ↗</a>
+        </article>
+
+        <article class="panel mountain-panel">
+          <div class="section-heading"><div><p class="eyebrow">EN DIRECTO</p><h2>Webcams</h2></div><span class="source-tag">MONTAÑA</span></div>
+          <p>Acceso rápido a cámaras de las zonas de interés. La disponibilidad de imagen integrada depende de cada operador.</p>
+          <div id="webcam-links" class="webcam-links"></div>
+        </article>
+      </section>
+      <footer><span>MeteoStation · MVP 0.1</span><span>Datos meteorológicos: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
