@@ -8,6 +8,7 @@
   <title>MeteoStation</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="stylesheet" href="assets/meteoaran.css">
+  <link rel="stylesheet" href="assets/webcams.css">
 </head>
 <body>
   <div class="app-shell">
@@ -47,13 +48,7 @@
         </div>
         <p class="meteoaran-intro">Consulta aquí los partes y previsiones publicados por MeteoAran. El contenido se muestra desde su propia web, sin copiar ni modificar sus datos.</p>
         <div class="meteoaran-frame">
-          <iframe
-            id="meteoaran-frame"
-            title="Previsión original publicada por MeteoAran"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
+          <iframe id="meteoaran-frame" title="Previsión original publicada por MeteoAran" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
         <div class="meteoaran-credit">
           <span>Fuente: <strong>MeteoAran</strong>. Contenido original y actualizado por sus autores. Integración para uso personal.</span>
@@ -69,16 +64,17 @@
           <a class="text-link" href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">Ver mapa nacional de avisos de AEMET ↗</a>
         </article>
 
-        <article class="panel mountain-panel">
-          <div class="section-heading"><div><p class="eyebrow">EN DIRECTO</p><h2>Webcams</h2></div><span class="source-tag">MONTAÑA</span></div>
-          <p>Cámaras agrupadas por localidad. Se abren en la web del operador; algunas imágenes pueden actualizarse periódicamente y no ser vídeo continuo.</p>
+        <article class="panel mountain-panel" id="webcams-panel">
+          <div class="section-heading"><div><p class="eyebrow">EN DIRECTO</p><h2>Webcams</h2></div><span class="source-tag">CÁMARAS</span></div>
+          <p id="webcams-description">Cámaras disponibles para la localidad seleccionada.</p>
           <div id="webcam-links" class="webcam-links"></div>
         </article>
       </section>
-      <footer><span>MeteoStation · MVP 0.4.4</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Previsión Aran: <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">MeteoAran</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
+      <footer><span>MeteoStation · MVP 0.4.5</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Previsión Aran: <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">MeteoAran</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
     </main>
   </div>
   <script src="assets/app.js"></script>
   <script src="assets/meteoaran-toggle.js"></script>
+  <script src="assets/webcams.js"></script>
 </body>
 </html>
