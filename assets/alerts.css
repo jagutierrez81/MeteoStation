@@ -1,1 +1,22 @@
-.aemet-panel{margin-top:16px}.aemet-frame{width:100%;height:540px;overflow:hidden;-webkit-overflow-scrolling:touch;border:1px solid rgba(255,255,255,.14);border-radius:13px;background:#fff}.aemet-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}.aemet-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:11px;color:#b6c7d8;font-size:10px;line-height:1.5}.aemet-footer a{color:#b8d7f4;text-decoration:none;white-space:nowrap}.aemet-note{margin:9px 0 0;color:#9fb3c8;font-size:10px;line-height:1.5}.aemet-panel .alert-links{display:none}@media(max-width:700px){.aemet-panel{padding:16px}.aemet-frame{height:560px}.aemet-footer{display:block}.aemet-footer a{display:inline-block;margin-top:7px}}
+.aemet-panel{margin-top:16px}
+.aemet-status{padding:12px 14px;border-radius:11px;background:rgba(255,255,255,.07);color:#d9e7f4;font-size:12px;line-height:1.5}
+.aemet-status.no-alerts{border:1px solid rgba(105,190,145,.35)}
+.aemet-status.unavailable{border:1px solid rgba(245,174,94,.45);color:#ffd9ad}
+.aemet-status.has-alerts{border:1px solid rgba(245,174,94,.5)}
+.aemet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
+.aemet-card{padding:14px;border:1px solid rgba(255,255,255,.14);border-radius:13px;background:rgba(7,22,39,.27)}
+.aemet-card h3{margin:9px 0 5px;font-size:15px}
+.aemet-card p{margin:7px 0}
+.aemet-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.aemet-level,.aemet-severity{font-size:10px;text-transform:uppercase;letter-spacing:.5px}
+.aemet-level{font-weight:700;color:#ffe0a6}
+.aemet-area,.aemet-validity{color:#afc2d5;font-size:10px}
+.aemet-validity{margin-top:10px;padding-top:9px;border-top:1px solid rgba(255,255,255,.1)}
+.aemet-instruction{color:#f1d8b8!important}
+.severity-extreme{border-color:rgba(230,75,75,.8)}
+.severity-severe{border-color:rgba(237,139,62,.7)}
+.severity-moderate{border-color:rgba(239,197,75,.6)}
+.aemet-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;color:#b6c7d8;font-size:10px;line-height:1.5}
+.aemet-footer a{color:#b8d7f4;text-decoration:none;white-space:nowrap}
+.aemet-note{margin:9px 0 0;color:#9fb3c8;font-size:10px;line-height:1.5}
+@media(max-width:700px){.aemet-panel{padding:16px}.aemet-footer{display:block}.aemet-footer a{display:inline-block;margin-top:7px}.aemet-cards{grid-template-columns:1fr}}

@@ -1,0 +1,46 @@
+METEOSTATION v0.6.0
+====================
+
+IMPORTANTE: paquete incremental preparado sobre los archivos remotos revisados.
+No sustituye app.js, styles.css, meteoaran.css ni meteoaran-toggle.js.
+
+ARCHIVOS A SUSTITUIR:
+- index.html
+- assets/webcams.js
+- assets/webcams.css
+- assets/alerts.js
+- assets/alerts.css
+
+ARCHIVOS NUEVOS:
+- .github/workflows/aemet-alerts.yml
+- scripts/update_aemet_alerts.py
+- data/alerts.json
+
+PUBLICACIÓN:
+1. Sube los archivos respetando las rutas indicadas.
+2. En GitHub > Actions, habilita workflows si GitHub lo solicita.
+3. Ejecuta manualmente "Update AEMET alerts" con Run workflow.
+4. Comprueba que termina en verde y que data/alerts.json cambia a status "ok".
+5. GitHub Pages desplegará el JSON junto con la web.
+
+PERMISOS:
+El workflow declara permissions: contents: write únicamente para ese job.
+La configuración general del repositorio debe permitir Read and write permissions.
+
+AVISOS AEMET:
+Se consulta el índice RSS/CAP oficial de AEMET. Si el formato cambia o no se pueden descargar
+los CAP, el workflow falla y conserva el último JSON válido. La web distingue ese caso de
+"Sin avisos activos". La correspondencia de zona se basa en los nombres oficiales del área
+incluidos en areaDesc; conviene validar la primera ejecución real antes de confiar en la tarjeta.
+
+WEBCAMS:
+- Vielha/Vilac/Espitau: reproductores oficiales de Projecte 4 Estacions, integrados en iframe.
+- Arròs: módulo oculto.
+- Baqueira: página oficial integrada como iframe, con enlace alternativo; el sitio puede bloquear
+  la inserción y no se han encontrado endpoints oficiales directos confirmados.
+- Torrelodones: imagen DGT 895 con refresco cada 5 minutos.
+- Luarca: reproductor Angelcam y enlace municipal.
+Las cámaras externas pueden cambiar o restringir la inserción; comprueba cada reproductor en Safari.
+
+COMPATIBILIDAD:
+JavaScript escrito en ES5. El workflow utiliza Python 3 en GitHub Actions.

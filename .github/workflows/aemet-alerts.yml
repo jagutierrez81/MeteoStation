@@ -1,0 +1,33 @@
+name: Update AEMET alerts
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update_aemet_alerts.py"
+      - ".github/workflows/aemet-alerts.yml"
+permissions:
+  contents: write
+concurrency:
+  group: aemet-alerts
+  cancel-in-progress: true
+jobs:
+  update-alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch and normalize AEMET CAP alerts
+        run: python scripts/update_aemet_alerts.py
+      - name: Commit updated alerts JSON
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update AEMET alerts"
+          file_pattern: data/alerts.json
