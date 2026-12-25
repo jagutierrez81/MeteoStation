@@ -1,4 +1,4 @@
-/* MeteoStation 0.6.1 — cámaras por localidad. JavaScript ES5 / Safari 12. */
+/* MeteoStation 0.6.2 — cámaras por localidad. JavaScript ES5 / Safari 12. */
 (function () {
   "use strict";
   var tabs = document.getElementById("location-tabs");
@@ -66,6 +66,12 @@
         c.url + '?t=' + new Date().getTime() + '" alt="' + c.name + '"></div>';
       credit.innerHTML = c.credit;
       if (c.refresh) startTimer();
+    } else if (c.type === "frame") {
+      view.innerHTML = '<div class="webcam-main"><iframe title="' + c.name +
+        '" src="' + c.url + '" style="display:block;width:100%;height:100%;border:0;background:#071629" allowfullscreen></iframe></div>';
+      credit.innerHTML = c.credit || "";
+      if (c.openUrl) credit.innerHTML += (credit.innerHTML ? " " : "") +
+        safeLink(c.openUrl, c.openLabel || "Abrir cámara en Safari");
     } else {
       view.innerHTML = '<div class="webcam-external">' +
         '<div class="webcam-external-icon" aria-hidden="true">◉</div>' +
@@ -90,10 +96,10 @@
       panel.style.display = "none"; content.innerHTML = ""; desc.innerHTML = "";
     } else if (index === 2) {
       setCameras([{
-        name:"Webcams oficiales",type:"external",url:"https://www.baqueira.es/es/webcams",
-        message:"Consulta las cámaras directamente en la web oficial de Baqueira-Beret.",
-        button:"Abrir webcams de Baqueira"
-      }],"Webcams oficiales de la estación, abiertas en la página de Baqueira-Beret.");
+        name:"Webcams oficiales",type:"frame",url:"https://www.baqueira.es/es/webcams",
+        credit:"Página oficial de Baqueira-Beret. Si no carga dentro de MeteoStation, puedes abrirla directamente.",
+        openUrl:"https://www.baqueira.es/es/webcams",openLabel:"Abrir webcams oficiales de Baqueira"
+      }],"Webcams oficiales de Baqueira-Beret, mostradas dentro de MeteoStation.");
     } else if (index === 3) {
       setCameras([{
         name:"A-6 · km 30,300",type:"image",url:dgtBase,refresh:true,
@@ -102,13 +108,12 @@
       }],"Cámara DGT de la A-6, km 30,300, en el entorno de Torrelodones.");
     } else if (index === 4) {
       setCameras([{
-  name:"Panorámica de Luarca HD",
-  type:"external",
-  url:"https://www.webcamsdeasturias.com/asturias/comarca-vaqueira/valdes/luarca/panoramica-puerto-luarca-hd/193/",
-  message:"Webcam HD desde el mirador de Luarca, con vistas al puerto, la villa, el faro y el mar Cantábrico.",
-  button:"Ver panorámica de Luarca",
-  credit:"Fuente: Webcams de Asturias, con la colaboración del Ayuntamiento de Valdés."
-}],"Cámara panorámica HD de Luarca. Se abre en Safari para garantizar la compatibilidad con el iPad.");
+        name:"Panorámica de Luarca HD",type:"external",
+        url:"https://www.webcamsdeasturias.com/asturias/comarca-vaqueira/valdes/luarca/panoramica-puerto-luarca-hd/193/",
+        message:"Webcam HD desde el mirador de Luarca, con vistas al puerto, la villa, el faro y el mar Cantábrico.",
+        button:"Ver panorámica de Luarca",
+        credit:"Fuente: Webcams de Asturias, con la colaboración del Ayuntamiento de Valdés."
+      }],"Cámara panorámica HD de Luarca. Se abre en Safari para garantizar la compatibilidad con el iPad.");
     }
   }
   render(3);
