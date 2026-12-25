@@ -1,0 +1,47 @@
+/* MeteoStation 0.4.5 — presentación de webcams */
+.webcam-links { display:block; }
+.webcam-group { padding:10px 0; border-top:1px solid rgba(255,255,255,.10); }
+.webcam-group:first-child { border-top:0; padding-top:0; }
+.webcam-group strong { display:block; margin-bottom:9px; color:#f0f5fa; font-size:12px; }
+.webcam-group a {
+  display:inline-block;
+  margin:0 6px 7px 0;
+  padding:9px 11px;
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:10px;
+  color:#e4edf6;
+  font-size:11px;
+  text-decoration:none;
+}
+.webcam-note { display:block; margin:5px 0 0; color:#aebfd0; font-size:11px; line-height:1.5; }
+.webcam-image-wrap {
+  width:100%;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;
+  background:rgba(4,14,25,.5);
+  text-align:center;
+}
+.webcam-image-wrap img {
+  display:block;
+  width:100%;
+  height:auto;
+  min-height:100px;
+  color:#d5e1ed;
+  font-size:12px;
+}
+.webcam-meta {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:5px 12px;
+  margin:9px 0 4px;
+  color:#aebfd0;
+  font-size:10px;
+  line-height:1.5;
+}
+@media (max-width:700px) {
+  .webcam-meta { display:block; }
+  .webcam-meta span { display:block; }
+}
