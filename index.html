@@ -7,6 +7,7 @@
   <meta name="description" content="MeteoStation: meteorología de montaña y localidades.">
   <title>MeteoStation</title>
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/meteoaran.css">
 </head>
 <body>
   <div class="app-shell">
@@ -39,6 +40,27 @@
         <div class="loading">Consultando datos meteorológicos…</div>
       </section>
 
+      <section class="panel meteoaran-panel" aria-labelledby="meteoaran-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">PREVISIÓN EXTERNA · VAL D’ARAN</p><h2 id="meteoaran-title">MeteoAran</h2></div>
+          <span class="source-tag">FUENTE ORIGINAL</span>
+        </div>
+        <p class="meteoaran-intro">Consulta aquí los partes y previsiones publicados por MeteoAran. El contenido se muestra desde su propia web, sin copiar ni modificar sus datos.</p>
+        <div class="meteoaran-frame">
+          <iframe
+            title="Previsión original publicada por MeteoAran"
+            src="https://meteoaran.com/es/forecast/archive"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="meteoaran-credit">
+          <span>Fuente: <strong>MeteoAran</strong>. Contenido original y actualizado por sus autores. Integración para uso personal.</span>
+          <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">Abrir previsión en MeteoAran ↗</a>
+        </div>
+      </section>
+
       <section class="lower-grid">
         <article class="panel alerts-panel">
           <div class="section-heading"><div><p class="eyebrow">SEGURIDAD</p><h2>Avisos oficiales</h2></div><span class="source-tag">AEMET</span></div>
@@ -53,7 +75,7 @@
           <div id="webcam-links" class="webcam-links"></div>
         </article>
       </section>
-      <footer><span>MeteoStation · MVP 0.4.2</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
+      <footer><span>MeteoStation · MVP 0.4.3</span><span>Meteorología: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Mapa: <a href="https://www.ventusky.com/" target="_blank" rel="noopener">Ventusky</a> · Previsión Aran: <a href="https://meteoaran.com/es/forecast/archive" target="_blank" rel="noopener">MeteoAran</a> · Avisos: <a href="https://www.aemet.es/" target="_blank" rel="noopener">AEMET</a></span></footer>
     </main>
   </div>
   <script src="assets/app.js"></script>
