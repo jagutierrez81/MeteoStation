@@ -2,7 +2,36 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2026-12-27T22:09:28.984597+00:00",
-  "alerts": [],
+  "generated_at": "2026-12-28T02:05:25.867087+00:00",
+  "alerts": [
+    {
+      "id": "2.49.0.0.724.0.ES.20261227225001.633301COCO30231798411801",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Aviso de costeros de nivel amarillo",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "onset": "2026-12-30T18:00:00+01:00",
+      "expires": "2026-12-30T23:59:59+01:00",
+      "sent": "2026-12-27T22:50:01-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261227225001.633301COCO30231798411801",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Moderate coastalevent warning",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
+      "onset": "2026-12-30T18:00:00+01:00",
+      "expires": "2026-12-30T23:59:59+01:00",
+      "sent": "2026-12-27T22:50:01-00:00"
+    }
+  ],
   "partial_errors": []
 }
