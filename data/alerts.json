@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2026-12-29T10:48:30.247741+00:00",
+  "generated_at": "2026-12-29T18:21:58.432369+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261229101504.633301COCO30231798539304",
@@ -59,6 +59,34 @@
       "onset": "2026-12-31T00:00:00+01:00",
       "expires": "2026-12-31T23:59:59+01:00",
       "sent": "2026-12-29T10:27:13-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261229180250.692501NENV31231798567370",
+      "zone_code": "692501",
+      "zone": "Valle de Arán",
+      "area": "Valle de Arán",
+      "event": "Aviso de nevadas de nivel amarillo",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "onset": "2026-12-31T16:00:00+01:00",
+      "expires": "2026-12-31T23:59:59+01:00",
+      "sent": "2026-12-29T18:02:50-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261229180250.692501NENV31231798567370",
+      "zone_code": "692501",
+      "zone": "Valle de Arán",
+      "area": "Valle de Arán",
+      "event": "Moderate snow warning",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Twentyfour-hours accumulated snowfall: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m.",
+      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
+      "onset": "2026-12-31T16:00:00+01:00",
+      "expires": "2026-12-31T23:59:59+01:00",
+      "sent": "2026-12-29T18:02:50-00:00"
     }
   ],
   "partial_errors": []
