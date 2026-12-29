@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2026-12-28T20:20:22.901881+00:00",
+  "generated_at": "2026-12-29T03:05:32.207376+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261228103433.633301COCO30231798454073",
@@ -31,6 +31,34 @@
       "onset": "2026-12-30T18:00:00+01:00",
       "expires": "2026-12-30T23:59:59+01:00",
       "sent": "2026-12-28T10:34:33-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261228225002.633301COCO31231798498202",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Aviso de costeros de nivel naranja",
+      "severity": "Severe",
+      "level": "Naranja",
+      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "onset": "2026-12-31T00:00:00+01:00",
+      "expires": "2026-12-31T23:59:59+01:00",
+      "sent": "2026-12-28T22:50:02-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261228225002.633301COCO31231798498202",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Severe coastalevent warning",
+      "severity": "Severe",
+      "level": "Naranja",
+      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+      "instruction": "Be prepared. Take precautions and keep up to date with the latest weather forecast. Severe damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
+      "onset": "2026-12-31T00:00:00+01:00",
+      "expires": "2026-12-31T23:59:59+01:00",
+      "sent": "2026-12-28T22:50:02-00:00"
     }
   ],
   "partial_errors": []
