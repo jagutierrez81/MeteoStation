@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2026-12-30T03:53:35.994571+00:00",
+  "generated_at": "2026-12-30T11:23:47.983051+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261229101504.633301COCO30231798539304",
@@ -33,88 +33,116 @@
       "sent": "2026-12-29T10:15:04-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229102713.633301COCO31231798540033",
+      "id": "2.49.0.0.724.0.ES.20261230095322.633301COCO31231798624402",
       "zone_code": "633301",
       "zone": "Litoral occidental asturiano",
       "area": "Costa - Litoral occidental asturiano",
       "event": "Aviso de costeros de nivel naranja",
       "severity": "Severe",
       "level": "Naranja",
-      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
+      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
       "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "onset": "2026-12-31T00:00:00+01:00",
       "expires": "2026-12-31T23:59:59+01:00",
-      "sent": "2026-12-29T10:27:13-00:00"
+      "sent": "2026-12-30T09:53:22-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229102713.633301COCO31231798540033",
+      "id": "2.49.0.0.724.0.ES.20261230095322.633301COCO31231798624402",
       "zone_code": "633301",
       "zone": "Litoral occidental asturiano",
       "area": "Costa - Litoral occidental asturiano",
       "event": "Severe coastalevent warning",
       "severity": "Severe",
       "level": "Naranja",
-      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
+      "description": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
       "instruction": "Be prepared. Take precautions and keep up to date with the latest weather forecast. Severe damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
       "onset": "2026-12-31T00:00:00+01:00",
       "expires": "2026-12-31T23:59:59+01:00",
-      "sent": "2026-12-29T10:27:13-00:00"
+      "sent": "2026-12-30T09:53:22-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229225001.633301COCO01231798584601",
+      "id": "2.49.0.0.724.0.ES.20261230103923.633301COCO01231798627163",
       "zone_code": "633301",
       "zone": "Litoral occidental asturiano",
       "area": "Costa - Litoral occidental asturiano",
       "event": "Aviso de costeros de nivel naranja",
       "severity": "Severe",
       "level": "Naranja",
-      "description": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+      "description": "Viento del oeste o suroeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
       "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "onset": "2027-01-01T00:00:00+01:00",
       "expires": "2027-01-01T23:59:59+01:00",
-      "sent": "2026-12-29T22:50:01-00:00"
+      "sent": "2026-12-30T10:39:23-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229225001.633301COCO01231798584601",
+      "id": "2.49.0.0.724.0.ES.20261230103923.633301COCO01231798627163",
       "zone_code": "633301",
       "zone": "Litoral occidental asturiano",
       "area": "Costa - Litoral occidental asturiano",
       "event": "Severe coastalevent warning",
       "severity": "Severe",
       "level": "Naranja",
-      "description": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+      "description": "Viento del oeste o suroeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
       "instruction": "Be prepared. Take precautions and keep up to date with the latest weather forecast. Severe damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
       "onset": "2027-01-01T00:00:00+01:00",
       "expires": "2027-01-01T23:59:59+01:00",
-      "sent": "2026-12-29T22:50:01-00:00"
+      "sent": "2026-12-30T10:39:23-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229180250.692501NENV31231798567370",
+      "id": "2.49.0.0.724.0.ES.20261230094735.692501NENV31231798624055",
       "zone_code": "692501",
       "zone": "Valle de Arán",
       "area": "Valle de Arán",
       "event": "Aviso de nevadas de nivel amarillo",
       "severity": "Moderate",
       "level": "Amarillo",
-      "description": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m.",
+      "description": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso continuará al día siguiente.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "onset": "2026-12-31T16:00:00+01:00",
+      "onset": "2026-12-31T12:00:00+01:00",
       "expires": "2026-12-31T23:59:59+01:00",
-      "sent": "2026-12-29T18:02:50-00:00"
+      "sent": "2026-12-30T09:47:35-00:00"
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261229180250.692501NENV31231798567370",
+      "id": "2.49.0.0.724.0.ES.20261230094735.692501NENV31231798624055",
       "zone_code": "692501",
       "zone": "Valle de Arán",
       "area": "Valle de Arán",
       "event": "Moderate snow warning",
       "severity": "Moderate",
       "level": "Amarillo",
-      "description": "Twentyfour-hours accumulated snowfall: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m.",
+      "description": "Twentyfour-hours accumulated snowfall: 10 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso continuará al día siguiente.",
       "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
-      "onset": "2026-12-31T16:00:00+01:00",
+      "onset": "2026-12-31T12:00:00+01:00",
       "expires": "2026-12-31T23:59:59+01:00",
-      "sent": "2026-12-29T18:02:50-00:00"
+      "sent": "2026-12-30T09:47:35-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261230103923.692501NENV01051798627163",
+      "zone_code": "692501",
+      "zone": "Valle de Arán",
+      "area": "Valle de Arán",
+      "event": "Aviso de nevadas de nivel amarillo",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso es una continuación del día anterior.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "onset": "2027-01-01T00:00:00+01:00",
+      "expires": "2027-01-01T05:59:59+01:00",
+      "sent": "2026-12-30T10:39:23-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261230103923.692501NENV01051798627163",
+      "zone_code": "692501",
+      "zone": "Valle de Arán",
+      "area": "Valle de Arán",
+      "event": "Moderate snow warning",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Twentyfour-hours accumulated snowfall: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso es una continuación del día anterior.",
+      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
+      "onset": "2027-01-01T00:00:00+01:00",
+      "expires": "2027-01-01T05:59:59+01:00",
+      "sent": "2026-12-30T10:39:23-00:00"
     }
   ],
   "partial_errors": []
