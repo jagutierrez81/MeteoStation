@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2027-01-01T01:39:28.551388+00:00",
+  "generated_at": "2027-01-01T08:53:47.512107+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261231103220.633301COCO01231798713140",
