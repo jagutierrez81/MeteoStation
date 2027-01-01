@@ -2,8 +2,36 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2027-01-01T16:57:54.557120+00:00",
+  "generated_at": "2027-01-01T22:31:29.501637+00:00",
   "alerts": [
+    {
+      "id": "2.49.0.0.724.0.ES.20270101180037.633301COCO03231798826437",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Aviso de costeros de nivel amarillo",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Viento del Oeste de 50 a 61 km/h (Fuerza 7).",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "onset": "2027-01-03T18:00:00+01:00",
+      "expires": "2027-01-03T23:59:59+01:00",
+      "sent": "2027-01-01T18:00:37-00:00"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20270101180037.633301COCO03231798826437",
+      "zone_code": "633301",
+      "zone": "Litoral occidental asturiano",
+      "area": "Costa - Litoral occidental asturiano",
+      "event": "Moderate coastalevent warning",
+      "severity": "Moderate",
+      "level": "Amarillo",
+      "description": "Viento del Oeste de 50 a 61 km/h (Fuerza 7).",
+      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
+      "onset": "2027-01-03T18:00:00+01:00",
+      "expires": "2027-01-03T23:59:59+01:00",
+      "sent": "2027-01-01T18:00:37-00:00"
+    },
     {
       "id": "2.49.0.0.724.0.ES.20270101102927.692501NENV03111798799367",
       "zone_code": "692501",
