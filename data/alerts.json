@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2027-01-02T02:55:29.719728+00:00",
+  "generated_at": "2027-01-02T09:42:57.578900+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20270101180037.633301COCO03231798826437",
@@ -58,62 +58,6 @@
       "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
       "onset": "2027-01-03T00:00:00+01:00",
       "expires": "2027-01-03T11:59:59+01:00",
-      "sent": "2027-01-01T10:29:27-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102741.722801VIRM02171798799261",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Aviso de vientos de nivel amarillo",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "onset": "2027-01-02T03:00:00+01:00",
-      "expires": "2027-01-02T17:59:59+01:00",
-      "sent": "2027-01-01T10:27:41-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102741.722801VIRM02171798799261",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Moderate wind warning",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Maximum gust of wind: 80 km/h. Vientos de componente oeste.",
-      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
-      "onset": "2027-01-02T03:00:00+01:00",
-      "expires": "2027-01-02T17:59:59+01:00",
-      "sent": "2027-01-01T10:27:41-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102927.722801NENV03191798799367",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Aviso de nevadas de nivel amarillo",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Acumulación de nieve en 24 horas: 5 cm. Cota de la nieve 1100 a 1200 metros, acumulados por encima de 1300 a 1400 metros. Al final del periodo de validez subirá la cota, siendo las precipitaciones en forma de lluvia.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "onset": "2027-01-03T06:00:00+01:00",
-      "expires": "2027-01-03T19:59:59+01:00",
-      "sent": "2027-01-01T10:29:27-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102927.722801NENV03191798799367",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Moderate snow warning",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Twentyfour-hours accumulated snowfall: 5 cm. Cota de la nieve 1100 a 1200 metros, acumulados por encima de 1300 a 1400 metros. Al final del periodo de validez subirá la cota, siendo las precipitaciones en forma de lluvia.",
-      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
-      "onset": "2027-01-03T06:00:00+01:00",
-      "expires": "2027-01-03T19:59:59+01:00",
       "sent": "2027-01-01T10:29:27-00:00"
     }
   ],
