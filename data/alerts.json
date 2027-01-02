@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "AEMET RSS/CAP",
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
-  "generated_at": "2027-01-01T22:31:29.501637+00:00",
+  "generated_at": "2027-01-02T02:55:29.719728+00:00",
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20270101180037.633301COCO03231798826437",
@@ -86,34 +86,6 @@
       "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
       "onset": "2027-01-02T03:00:00+01:00",
       "expires": "2027-01-02T17:59:59+01:00",
-      "sent": "2027-01-01T10:27:41-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102741.722801PRP202231798799261",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Aviso de lluvias de nivel amarillo",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Precipitación acumulada en 12 horas: 40 mm. Estos acumulados se esperan principalmente en zonas altas. Las precipitaciones pueden producir deshielos.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "onset": "2027-01-02T10:00:00+01:00",
-      "expires": "2027-01-02T23:59:59+01:00",
-      "sent": "2027-01-01T10:27:41-00:00"
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20270101102741.722801PRP202231798799261",
-      "zone_code": "722801",
-      "zone": "Sierra de Madrid",
-      "area": "Sierra de Madrid",
-      "event": "Moderate rain warning",
-      "severity": "Moderate",
-      "level": "Amarillo",
-      "description": "Twelve-hours accumulated precipitation: 40 mm. Estos acumulados se esperan principalmente en zonas altas. Las precipitaciones pueden producir deshielos.",
-      "instruction": "Be aware, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas.",
-      "onset": "2027-01-02T10:00:00+01:00",
-      "expires": "2027-01-02T23:59:59+01:00",
       "sent": "2027-01-01T10:27:41-00:00"
     },
     {
